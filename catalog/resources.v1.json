@@ -1088,6 +1088,53 @@
     {
       "corrections": [],
       "dates": {
+        "createdAt": "2026-12-03"
+      },
+      "editorialStatus": "published",
+      "evidenceStatus": "unreviewed",
+      "id": "awesome-nfl-data:source:r-1b89b75ad2c2ae26",
+      "kind": "source",
+      "legacyIds": [],
+      "limitations": [
+        "Catalog inclusion is curation, not endorsement, permission, maintenance proof, or model fitness proof.",
+        "This record does not establish a dataset vintage, retrieval snapshot, license grant, or current availability."
+      ],
+      "projectId": "awesome-nfl-data",
+      "provenance": {
+        "methodIds": [],
+        "sourceIds": []
+      },
+      "relationships": [],
+      "schemaVersion": "1.1",
+      "semantics": {
+        "domains": [
+          "sports"
+        ],
+        "entities": [],
+        "tags": [
+          "catalog-resource"
+        ],
+        "topics": [
+          "open-data-apis"
+        ]
+      },
+      "source": {
+        "accessStatus": "unknown",
+        "authorityRole": "unknown",
+        "canonicalUrl": "https://github.com/nightlydata-official/nfl-analytics-open-data",
+        "license": "Resource-specific terms apply; catalog inclusion grants no license.",
+        "methodologyWarnings": [
+          "Review the publisher methodology, access conditions, license, retrieval date, review date, and as-of meaning before use."
+        ],
+        "publisher": "Pigskin Nightly NFL analytics open data"
+      },
+      "summary": "Weekly CSV tables of derived NFL analytics (game-model forecasts with calibration, referee crew tendencies, end-of-game clock decisions, market-versus-model games, scheme traits, cap hits against production, stadium and surface splits, coaching careers) with a `datapackage.json` data dictionary; CC BY 4.0, mirrored on Hugging Face and Kaggle and archived monthly on Zenodo with a DOI; values are model outputs and aggregates from the publisher, not official NFL statistics, and each weekly refresh replaces the previous tables.",
+      "title": "Pigskin Nightly NFL analytics open data",
+      "visibility": "public"
+    },
+    {
+      "corrections": [],
+      "dates": {
         "createdAt": "2026-08-30"
       },
       "editorialStatus": "published",
