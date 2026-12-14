@@ -1464,6 +1464,53 @@
     {
       "corrections": [],
       "dates": {
+        "createdAt": "2026-12-14"
+      },
+      "editorialStatus": "published",
+      "evidenceStatus": "unreviewed",
+      "id": "awesome-nfl-data:source:r-2aad6f908840ba1d",
+      "kind": "source",
+      "legacyIds": [],
+      "limitations": [
+        "Catalog inclusion is curation, not endorsement, permission, maintenance proof, or model fitness proof.",
+        "This record does not establish a dataset vintage, retrieval snapshot, license grant, or current availability."
+      ],
+      "projectId": "awesome-nfl-data",
+      "provenance": {
+        "methodIds": [],
+        "sourceIds": []
+      },
+      "relationships": [],
+      "schemaVersion": "1.1",
+      "semantics": {
+        "domains": [
+          "sports"
+        ],
+        "entities": [],
+        "tags": [
+          "catalog-resource"
+        ],
+        "topics": [
+          "analytics-charting-tracking"
+        ]
+      },
+      "source": {
+        "accessStatus": "unknown",
+        "authorityRole": "unknown",
+        "canonicalUrl": "https://steezanomics.com/lab/nfl/defense-vs-position/",
+        "license": "Resource-specific terms apply; catalog inclusion grants no license.",
+        "methodologyWarnings": [
+          "Review the publisher methodology, access conditions, license, retrieval date, review date, and as-of meaning before use."
+        ],
+        "publisher": "Steezanomics NFL defense vs position"
+      },
+      "summary": "Public tables of what each NFL defense allows per game to quarterbacks, running backs, wide receivers and tight ends, with games counted, a through-date on every table, and a page per position and per team; position totals come from nflverse regular-season play-by-play and its season roster, quarterback passing figures from recorded box scores, and each figure is the whole position's allowance divided by team games, so it is not coverage or matchup tracking and is not opponent-adjusted. Regular season only. Web reference only: credited quotation of published figures is permitted, with no API, download, bulk-extraction or redistribution grant.",
+      "title": "Steezanomics NFL defense vs position",
+      "visibility": "public"
+    },
+    {
+      "corrections": [],
+      "dates": {
         "createdAt": "2026-08-30"
       },
       "editorialStatus": "published",
