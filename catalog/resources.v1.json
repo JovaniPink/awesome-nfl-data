@@ -2921,6 +2921,53 @@
     {
       "corrections": [],
       "dates": {
+        "createdAt": "2026-12-14"
+      },
+      "editorialStatus": "published",
+      "evidenceStatus": "unreviewed",
+      "id": "awesome-nfl-data:source:r-e57e788d3140c9d3",
+      "kind": "source",
+      "legacyIds": [],
+      "limitations": [
+        "Catalog inclusion is curation, not endorsement, permission, maintenance proof, or model fitness proof.",
+        "This record does not establish a dataset vintage, retrieval snapshot, license grant, or current availability."
+      ],
+      "projectId": "awesome-nfl-data",
+      "provenance": {
+        "methodIds": [],
+        "sourceIds": []
+      },
+      "relationships": [],
+      "schemaVersion": "1.1",
+      "semantics": {
+        "domains": [
+          "sports"
+        ],
+        "entities": [],
+        "tags": [
+          "catalog-resource"
+        ],
+        "topics": [
+          "metrics-methods"
+        ]
+      },
+      "source": {
+        "accessStatus": "unknown",
+        "authorityRole": "unknown",
+        "canonicalUrl": "https://opensourcefootball.com/posts/2026-12-02-nfl-wind-and-player-production/",
+        "license": "Resource-specific terms apply; catalog inclusion grants no license.",
+        "methodologyWarnings": [
+          "Review the publisher methodology, access conditions, license, retrieval date, review date, and as-of meaning before use."
+        ],
+        "publisher": "Wind and NFL Player Production (Open Source Football)"
+      },
+      "summary": "Reproducible study of how recorded game-time wind and temperature moved quarterback, receiver, and kicker production against each player's own season norm in 2014-2025 nflverse regular-season data, with full Python code, game-clustered intervals, and a list of results that did not hold up; free to read, uses recorded weather rather than forecasts, and has no precipitation, gust, or injury adjustments.",
+      "title": "Wind and NFL Player Production (Open Source Football)",
+      "visibility": "public"
+    },
+    {
+      "corrections": [],
+      "dates": {
         "createdAt": "2026-08-30"
       },
       "editorialStatus": "published",
