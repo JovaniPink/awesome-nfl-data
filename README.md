@@ -62,7 +62,6 @@ Programmatic and bulk access for research. Check dataset-specific licenses, upda
 - [Sportradar NFL API](https://developer.sportradar.com/football/docs/nfl-ig-api-basics) - Licensed B2B REST feeds for production applications that need structured schedules, rosters, statistics, and play-by-play with vendor support.
 - [EndzoneAPI](https://endzoneapi.com/) - Unofficial paid HTTP and MCP API with a limited free credit allowance for NFL play-by-play, model metrics, statistics, injuries, depth charts, snap counts, and bookmaker odds; its terms restrict standalone data redistribution and raw odds feeds, while separately open-licensed upstream data retains its own terms. Coverage and accuracy beyond the public documentation have not been independently qualified.
 - [NFL Weekly Stats & Injuries (Apify Actor)](https://apify.com/pennydata/nfl-weekly-stats-injuries) - Pay-per-use Apify Actor that returns weekly player stats and injury report rows as JSON or CSV by reading the open nflverse-data releases (CC BY 4.0); a convenience wrapper with no extra data of its own, so check nflverse freshness notes and retrieval dates.
-- [Sports Odds API (Apify)](https://apify.com/publicrecords/sports-odds-api) - Unofficial paid Apify Actor for point-in-time NFL sportsbook prices from public Kambi feeds; operator coverage varies, and full-board mode is limited to 12 operators per run. Requires an Apify account; historical analysis needs saved retrieval timestamps, each provider's terms apply, and authenticated output accuracy has not been independently qualified.
 - [Pigskin Nightly NFL analytics open data](https://github.com/nightlydata-official/nfl-analytics-open-data) - Weekly CSV tables of derived NFL analytics (game-model forecasts with calibration, referee crew tendencies, end-of-game clock decisions, market-versus-model games, scheme traits, cap hits against production, stadium and surface splits, coaching careers) with a `datapackage.json` data dictionary; CC BY 4.0, mirrored on Hugging Face and Kaggle and archived monthly on Zenodo with a DOI; values are model outputs and aggregates from the publisher, not official NFL statistics, and each weekly refresh replaces the previous tables.
 
 For live or preseason games, begin with NFL Scores or a licensed API. nflfastR's published
@@ -82,8 +81,8 @@ Use the official NFL injury reports for current weekly designations.
 
 These sources add models, human classifications, grades, or tracking-derived fields. Their outputs are not interchangeable with directly observed play-by-play facts.
 
-- [FTN Data](https://ftnfantasy.com/stats/sports-data) - Paid NFL charting and APIs covering play-by-play plus contextual fields such as routes, motion, personnel, coverage, and pressure; also offers DVOA data.
-- [SumerSports](https://sumersports.com/) - Public football analysis plus professional NFL scouting, roster, film, and analytics products; NFL product demos are limited to active football personnel and accredited media.
+- [FTN Data](https://ftnfantasy.com/stats/sports-data) - Paid NFL charting and APIs covering play-by-play plus contextual fields such as routes, motion, personnel, coverage, and pressure; also offers DVOA data. The wider FTN site carries sportsbook-partner promotions and betting picks.
+- [SumerSports](https://sumersports.com/) - Football analysis, much of it now inside the paid SumerPass fan subscription, plus professional NFL scouting, roster, film, and analytics products.
 - [PFF NFL](https://www.pff.com/nfl) - Subscription player grades, advanced statistics, and position-specific charting. Grades are evaluations produced by PFF's framework, not physical measurements.
 - [Sports Info Solutions Football](https://www.sportsinfosolutions.com/football/) - Professional NFL and college charting, advanced metrics, and commercial data feeds, including Total Points; its legacy DataHub also retains a free public tier.
 - [RBSDM](https://rbsdm.com/) - Public EPA-based team and player dashboards built from play-by-play data.
@@ -137,15 +136,15 @@ Low-temperature shows where arguments are usually grounded in film, personnel, d
 
 - [The Athletic Football Show](https://podcasts.apple.com/us/podcast/the-athletic-football-show-a-show-about-the-nfl/id1528622068) - Best all-around mix of league-wide scheme, coaching, roster construction, and player evaluation.
 - [The Mina Kimes Show featuring Lenny](https://www.espn.com/espnradio/podcast/archive/_/id/2544457) - Accessible weekly analysis of every team's strengths, weaknesses, personnel, and schematic direction.
-- [Check the Mic](https://podcasts.apple.com/us/podcast/check-the-mic-with-steve-palazzolo-sam-monson/id1761398472) - The 33rd Team's high-volume previews and reviews of every NFL game, player performance, analytics, and team-building discussion from Steve Palazzolo and Sam Monson.
+- [Check the Mic](https://podcasts.apple.com/us/podcast/check-the-mic-with-steve-palazzolo-sam-monson/id1761398472) - The 33rd Team's high-volume previews and reviews of every NFL game, player performance, analytics, and team-building discussion from Steve Palazzolo and Sam Monson; episodes carry sportsbook sponsorship.
 - [The Bill Barnwell Show](https://www.espn.com/espnradio/podcast/archive?id=15230808) - Transactions, contracts, coaching decisions, team-building logic, and analytical skepticism.
 - [NFL Daily](https://www.nfl.com/podcasts/nfl-daily) - Frequent league-news layer hosted by Gregg Rosenthal with rotating reporters and analysts; depth varies by episode.
 
 ## Metrics & Methods
 
-- [nflfastR Models](https://opensourcefootball.com/posts/2020-09-28-nflfastr-ep-wp-and-cp-models/) - Documentation for expected points, win probability, completion probability, expected yards after catch, and expected-pass models.
+- [nflfastR Models](https://opensourcefootball.com/posts/2020-09-28-nflfastr-ep-wp-and-cp-models/) - Documentation for expected points, win probability, completion probability, expected yards after catch, and expected-pass models; now an archived post whose code points to a data repository that no longer exists.
 - [nflverse Play-by-Play Dictionary](https://nflreadr.nflverse.com/articles/dictionary_pbp.html) - Field definitions for nflverse play-by-play data; consult this before interpreting model columns.
-- [FTN DVOA](https://ftnfantasy.com/stats/nfl/team-total-dvoa) - Opponent- and situation-adjusted team efficiency rankings and articles; downloads and additional views may require a subscription.
+- [FTN DVOA](https://ftnfantasy.com/stats/nfl/team-total-dvoa) - Opponent- and situation-adjusted team efficiency rankings and articles; downloads and additional views may require a subscription, and the wider FTN site carries sportsbook-partner promotions.
 - [Pro Football Reference Glossary](https://www.pro-football-reference.com/about/glossary.htm) - Definitions for conventional and advanced fields used throughout the site.
 
 ## Legacy / Archived
@@ -153,7 +152,7 @@ Low-temperature shows where arguments are usually grounded in film, personnel, d
 Useful for reproducibility and historical work, but not recommended as the default for a new project.
 
 - [nflverse-data-archives](https://github.com/nflverse/nflverse-data-archives) - Point-in-time and legacy nflverse release files for reproducibility and as-of research; archive snapshots overlap heavily and must not be concatenated as independent training observations.
-- [FiveThirtyEight NFL Elo](https://github.com/fivethirtyeight/nfl-elo-game) - Static MIT-licensed scores, Elo probabilities, model code, and reader forecasts for historical forecast evaluation; useful as a benchmark rather than a current production feed.
+- [FiveThirtyEight NFL Elo](https://github.com/fivethirtyeight/nfl-elo-game) - Static scores, Elo probabilities, model code, and reader forecasts for historical forecast evaluation, last updated in 2019; the repository shows no license file, so check reuse terms. Useful as a benchmark rather than a current production feed.
 - [nfl_data_py](https://github.com/nflverse/nfl_data_py) - Deprecated, read-only Python package archived in September 2025 and retained for older notebooks; new work should use nflreadpy.
 - [Advanced Football Analytics](https://www.advancedfootballanalytics.com/) - Archived essays and early public NFL EPA/WPA work.
 - [Move the Sticks](https://podcasts.apple.com/us/podcast/nfl-news-hub/id915544088) - Former Daniel Jeremiah and Bucky Brooks scouting podcast; the long-running feed now identifies itself as NFL News Hub, so use it as an archive rather than assuming new episodes retain the original format.
