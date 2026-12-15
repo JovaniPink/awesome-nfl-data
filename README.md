@@ -142,7 +142,6 @@ Low-temperature shows where arguments are usually grounded in film, personnel, d
 
 ## Metrics & Methods
 
-- [nflfastR Models](https://opensourcefootball.com/posts/2020-09-28-nflfastr-ep-wp-and-cp-models/) - Documentation for expected points, win probability, completion probability, expected yards after catch, and expected-pass models; now an archived post whose code points to a data repository that no longer exists.
 - [nflverse Play-by-Play Dictionary](https://nflreadr.nflverse.com/articles/dictionary_pbp.html) - Field definitions for nflverse play-by-play data; consult this before interpreting model columns.
 - [FTN DVOA](https://ftnfantasy.com/stats/nfl/team-total-dvoa) - Opponent- and situation-adjusted team efficiency rankings and articles; downloads and additional views may require a subscription, and the wider FTN site carries sportsbook-partner promotions.
 - [Pro Football Reference Glossary](https://www.pro-football-reference.com/about/glossary.htm) - Definitions for conventional and advanced fields used throughout the site.
@@ -155,6 +154,7 @@ Useful for reproducibility and historical work, but not recommended as the defau
 - [FiveThirtyEight NFL Elo](https://github.com/fivethirtyeight/nfl-elo-game) - Static scores, Elo probabilities, model code, and reader forecasts for historical forecast evaluation, last updated in 2019; the repository shows no license file, so check reuse terms. Useful as a benchmark rather than a current production feed.
 - [nfl_data_py](https://github.com/nflverse/nfl_data_py) - Deprecated, read-only Python package archived in September 2025 and retained for older notebooks; new work should use nflreadpy.
 - [Advanced Football Analytics](https://www.advancedfootballanalytics.com/) - Archived essays and early public NFL EPA/WPA work.
+- [nflfastR Models](https://opensourcefootball.com/posts/2020-09-28-nflfastr-ep-wp-and-cp-models/) - Archived documentation for expected points, win probability, completion probability, expected yards after catch, and expected-pass models; its code points to a data repository that no longer exists, so use it to understand the models rather than to rebuild them.
 - [Move the Sticks](https://podcasts.apple.com/us/podcast/nfl-news-hub/id915544088) - Former Daniel Jeremiah and Bucky Brooks scouting podcast; the long-running feed now identifies itself as NFL News Hub, so use it as an archive rather than assuming new episodes retain the original format.
 
 ## Choosing a Data Stack

@@ -8,7 +8,7 @@ Every README link (71) was opened once on 2026-12-15 and checked for liveness, r
 - FTN Data and FTN DVOA: disclose that the wider FTN site carries sportsbook-partner promotions and betting picks.
 - SumerSports: much of the analysis now sits in the paid SumerPass fan subscription; the staff-and-media demo rule is no longer on the page.
 - Check the Mic: episodes carry sportsbook sponsorship.
-- nflfastR Models: the Open Source Football post is archived and its code points to a data repository that no longer exists.
+- nflfastR Models: the Open Source Football post is archived and its code points to a data repository that no longer exists, so the entry moved to Legacy / Archived.
 - FiveThirtyEight NFL Elo: the repository shows no license file, so the "MIT-licensed" claim was removed; last commit September 2019.
 
 ## Checked and left as is
