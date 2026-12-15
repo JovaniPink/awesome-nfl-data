@@ -100,6 +100,7 @@ These sources add models, human classifications, grades, or tracking-derived fie
 - [Stathead Football](https://stathead.com/football/) - Paid query tools for player, team, game, drive, streak, and play research.
 - [The Football Database](https://www.footballdb.com/) - Historical standings, scores, player statistics, and team records; useful as a secondary reference.
 - [Pro Football Archives](https://www.profootballarchives.com/) - Long-run professional-football records, rosters, standings, and results extending beyond the modern NFL.
+- [BET Intelligence: How accurate are betting odds?](https://betintell.com/are-betting-odds-accurate/) - Calibration study of NFL closing moneylines for 5,281 games (2006-2025 seasons, from nflverse): how often favorites won versus what the de-vigged odds implied, by price band with 95% intervals; free CC BY 4.0 CSV of aggregated bands (no game-level rows, moneyline only). Market data analysis, not picks.
 
 ## Contracts, Injuries & Transactions
 
