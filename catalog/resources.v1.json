@@ -1041,53 +1041,6 @@
     {
       "corrections": [],
       "dates": {
-        "createdAt": "2026-10-28"
-      },
-      "editorialStatus": "published",
-      "evidenceStatus": "unreviewed",
-      "id": "awesome-nfl-data:source:r-430c852305d8b0f3",
-      "kind": "source",
-      "legacyIds": [],
-      "limitations": [
-        "Catalog inclusion is curation, not endorsement, permission, maintenance proof, or model fitness proof.",
-        "This record does not establish a dataset vintage, retrieval snapshot, license grant, or current availability."
-      ],
-      "projectId": "awesome-nfl-data",
-      "provenance": {
-        "methodIds": [],
-        "sourceIds": []
-      },
-      "relationships": [],
-      "schemaVersion": "1.1",
-      "semantics": {
-        "domains": [
-          "sports"
-        ],
-        "entities": [],
-        "tags": [
-          "catalog-resource"
-        ],
-        "topics": [
-          "open-data-apis"
-        ]
-      },
-      "source": {
-        "accessStatus": "unknown",
-        "authorityRole": "unknown",
-        "canonicalUrl": "https://apify.com/publicrecords/sports-odds-api",
-        "license": "Resource-specific terms apply; catalog inclusion grants no license.",
-        "methodologyWarnings": [
-          "Review the publisher methodology, access conditions, license, retrieval date, review date, and as-of meaning before use."
-        ],
-        "publisher": "Sports Odds API (Apify)"
-      },
-      "summary": "Unofficial paid Apify Actor for point-in-time NFL sportsbook prices from public Kambi feeds; operator coverage varies, and full-board mode is limited to 12 operators per run. Requires an Apify account; historical analysis needs saved retrieval timestamps, each provider's terms apply, and authenticated output accuracy has not been independently qualified.",
-      "title": "Sports Odds API (Apify)",
-      "visibility": "public"
-    },
-    {
-      "corrections": [],
-      "dates": {
         "createdAt": "2026-12-03"
       },
       "editorialStatus": "published",
@@ -1175,7 +1128,7 @@
         ],
         "publisher": "FTN Data"
       },
-      "summary": "Paid NFL charting and APIs covering play-by-play plus contextual fields such as routes, motion, personnel, coverage, and pressure; also offers DVOA data.",
+      "summary": "Paid NFL charting and APIs covering play-by-play plus contextual fields such as routes, motion, personnel, coverage, and pressure; also offers DVOA data. The wider FTN site carries sportsbook-partner promotions and betting picks.",
       "title": "FTN Data",
       "visibility": "public"
     },
@@ -1222,7 +1175,7 @@
         ],
         "publisher": "SumerSports"
       },
-      "summary": "Public football analysis plus professional NFL scouting, roster, film, and analytics products; NFL product demos are limited to active football personnel and accredited media.",
+      "summary": "Football analysis, much of it now inside the paid SumerPass fan subscription, plus professional NFL scouting, roster, film, and analytics products.",
       "title": "SumerSports",
       "visibility": "public"
     },
@@ -2632,7 +2585,7 @@
         ],
         "publisher": "Check the Mic"
       },
-      "summary": "The 33rd Team's high-volume previews and reviews of every NFL game, player performance, analytics, and team-building discussion from Steve Palazzolo and Sam Monson.",
+      "summary": "The 33rd Team's high-volume previews and reviews of every NFL game, player performance, analytics, and team-building discussion from Steve Palazzolo and Sam Monson; episodes carry sportsbook sponsorship.",
       "title": "Check the Mic",
       "visibility": "public"
     },
@@ -2737,53 +2690,6 @@
       },
       "editorialStatus": "published",
       "evidenceStatus": "unreviewed",
-      "id": "awesome-nfl-data:source:r-35c2dd2d2271db7e",
-      "kind": "source",
-      "legacyIds": [],
-      "limitations": [
-        "Catalog inclusion is curation, not endorsement, permission, maintenance proof, or model fitness proof.",
-        "This record does not establish a dataset vintage, retrieval snapshot, license grant, or current availability."
-      ],
-      "projectId": "awesome-nfl-data",
-      "provenance": {
-        "methodIds": [],
-        "sourceIds": []
-      },
-      "relationships": [],
-      "schemaVersion": "1.1",
-      "semantics": {
-        "domains": [
-          "sports"
-        ],
-        "entities": [],
-        "tags": [
-          "catalog-resource"
-        ],
-        "topics": [
-          "metrics-methods"
-        ]
-      },
-      "source": {
-        "accessStatus": "unknown",
-        "authorityRole": "unknown",
-        "canonicalUrl": "https://opensourcefootball.com/posts/2020-09-28-nflfastr-ep-wp-and-cp-models/",
-        "license": "Resource-specific terms apply; catalog inclusion grants no license.",
-        "methodologyWarnings": [
-          "Review the publisher methodology, access conditions, license, retrieval date, review date, and as-of meaning before use."
-        ],
-        "publisher": "nflfastR Models"
-      },
-      "summary": "Documentation for expected points, win probability, completion probability, expected yards after catch, and expected-pass models.",
-      "title": "nflfastR Models",
-      "visibility": "public"
-    },
-    {
-      "corrections": [],
-      "dates": {
-        "createdAt": "2026-08-30"
-      },
-      "editorialStatus": "published",
-      "evidenceStatus": "unreviewed",
       "id": "awesome-nfl-data:source:r-2bf8dc807f541b0c",
       "kind": "source",
       "legacyIds": [],
@@ -2867,7 +2773,7 @@
         ],
         "publisher": "FTN DVOA"
       },
-      "summary": "Opponent- and situation-adjusted team efficiency rankings and articles; downloads and additional views may require a subscription.",
+      "summary": "Opponent- and situation-adjusted team efficiency rankings and articles; downloads and additional views may require a subscription, and the wider FTN site carries sportsbook-partner promotions.",
       "title": "FTN DVOA",
       "visibility": "public"
     },
@@ -3008,7 +2914,7 @@
         ],
         "publisher": "FiveThirtyEight NFL Elo"
       },
-      "summary": "Static MIT-licensed scores, Elo probabilities, model code, and reader forecasts for historical forecast evaluation; useful as a benchmark rather than a current production feed.",
+      "summary": "Static scores, Elo probabilities, model code, and reader forecasts for historical forecast evaluation, last updated in 2019; the repository shows no license file, so check reuse terms. Useful as a benchmark rather than a current production feed.",
       "title": "FiveThirtyEight NFL Elo",
       "visibility": "public"
     },
@@ -3104,6 +3010,53 @@
       },
       "summary": "Archived essays and early public NFL EPA/WPA work.",
       "title": "Advanced Football Analytics",
+      "visibility": "public"
+    },
+    {
+      "corrections": [],
+      "dates": {
+        "createdAt": "2026-08-30"
+      },
+      "editorialStatus": "published",
+      "evidenceStatus": "unreviewed",
+      "id": "awesome-nfl-data:source:r-35c2dd2d2271db7e",
+      "kind": "source",
+      "legacyIds": [],
+      "limitations": [
+        "Catalog inclusion is curation, not endorsement, permission, maintenance proof, or model fitness proof.",
+        "This record does not establish a dataset vintage, retrieval snapshot, license grant, or current availability."
+      ],
+      "projectId": "awesome-nfl-data",
+      "provenance": {
+        "methodIds": [],
+        "sourceIds": []
+      },
+      "relationships": [],
+      "schemaVersion": "1.1",
+      "semantics": {
+        "domains": [
+          "sports"
+        ],
+        "entities": [],
+        "tags": [
+          "catalog-resource"
+        ],
+        "topics": [
+          "legacy-archived"
+        ]
+      },
+      "source": {
+        "accessStatus": "unknown",
+        "authorityRole": "unknown",
+        "canonicalUrl": "https://opensourcefootball.com/posts/2020-09-28-nflfastr-ep-wp-and-cp-models/",
+        "license": "Resource-specific terms apply; catalog inclusion grants no license.",
+        "methodologyWarnings": [
+          "Review the publisher methodology, access conditions, license, retrieval date, review date, and as-of meaning before use."
+        ],
+        "publisher": "nflfastR Models"
+      },
+      "summary": "Archived documentation for expected points, win probability, completion probability, expected yards after catch, and expected-pass models; its code points to a data repository that no longer exists, so use it to understand the models rather than to rebuild them.",
+      "title": "nflfastR Models",
       "visibility": "public"
     },
     {
