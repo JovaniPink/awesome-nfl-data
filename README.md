@@ -90,7 +90,7 @@ These sources add models, human classifications, grades, or tracking-derived fie
 - [Keel Stats](https://keelstats.com/nfl) - NFL statistical views alongside Keel's modeled EPA, rankings and projections; public pages are free, documented MCP access includes limited account-free coverage, free accounts expand history, and some tools require Pro. Credited editorial quotation of its own numbers is permitted; raw exports and bulk reuse are restricted, and MCP behavior has not been independently tested here.
 - [StatsNext NFL defense vs position](https://statsnext.com/nfl/defense-vs-position) - Public per-game box-score allowances to listed quarterbacks, running backs, wide receivers and tight ends, with sample dates, counts and recent-game comparisons; small samples, position assignments and lack of opponent adjustment limit interpretation. Free reading does not grant API, bulk-download or redistribution rights.
 - [nfelo](https://www.nfeloapp.com/) - Elo ratings, team tiers, quarterback adjustments, game projections, and model-focused NFL analysis.
-- [NoPunt](https://www.nopunt.com/) - Model estimates of win probability, margin, and confidence for regular-season NFL games, with a free JSON API that needs no authentication (docs at https://www.nopunt.com/docs) covering per-game model win probability, margin, and confidence tier plus team and power ratings. The publisher distinguishes retrospective backtests from timestamped live picks; performance claims are not independently verified here, and betting and fantasy tools require a subscription.
+- [NoPunt](https://www.nopunt.com/) - Model estimates of win probability, margin, and confidence for regular-season NFL games, with a free JSON API that needs no authentication (documented on the site) covering per-game model win probability, margin, and confidence tier plus team and power ratings. The publisher distinguishes retrospective backtests from timestamped live picks; performance claims are not independently verified here, and betting and fantasy tools require a subscription.
 - [ESPN Analytics](https://www.espn.com/analytics/) - Public analytical models and explainers, including blocking and pass-rush win-rate work; availability varies by season and feature.
 - [Unexpected Points](https://www.unexpectedpoints.com/) - Current model-driven articles, power rankings, and advanced game reviews; some posts require a subscription, and the podcast feed stopped updating in December 2024.
 
@@ -124,7 +124,7 @@ High-signal channels that teach scheme, technique, scouting, and roster construc
 
 - [The QB School](https://www.youtube.com/@TheQBSchool) - Former NFL quarterback J.T. O'Sullivan explains reads, progressions, protections, route concepts, footwork, and defensive rotations with All-22 film.
 - [Thinking Football](https://www.youtube.com/@ThinkingFootball) - Polished film essays connecting player execution, offensive structure, defensive answers, and historical context.
-- [The Athletic Football Show](https://www.youtube.com/@TAFootballShow) - League-wide scheme, personnel, coaching, and roster-construction analysis, with selected film-room episodes.
+- [The Athletic Football Show (YouTube)](https://www.youtube.com/@TAFootballShow) - League-wide scheme, personnel, coaching, and roster-construction analysis, with selected film-room episodes.
 - [Brett Kollmann](https://www.youtube.com/@BrettKollmann) - Detailed film essays on NFL players, prospects, trends, and schematic fit.
 - [Bootleg Football](https://www.youtube.com/@BootlegFootball) - Long-form team, draft, scouting, roster, and scheme analysis from Brett Kollmann and E.J. Snyder.
 - [Kurt Warner x QBConfidential](https://www.youtube.com/@kurtwarnerqbc) - Advanced quarterback-room analysis of progressions, leverage, coverage indicators, route conversions, timing, and footwork.
@@ -135,7 +135,7 @@ High-signal channels that teach scheme, technique, scouting, and roster construc
 
 Low-temperature shows where arguments are usually grounded in film, personnel, data, coaching structure, or front-office constraints.
 
-- [The Athletic Football Show](https://podcasts.apple.com/us/podcast/the-athletic-football-show-a-show-about-the-nfl/id1528622068) - Best all-around mix of league-wide scheme, coaching, roster construction, and player evaluation.
+- [The Athletic Football Show (Podcast)](https://podcasts.apple.com/us/podcast/the-athletic-football-show-a-show-about-the-nfl/id1528622068) - Best all-around mix of league-wide scheme, coaching, roster construction, and player evaluation.
 - [The Mina Kimes Show featuring Lenny](https://www.espn.com/espnradio/podcast/archive/_/id/2544457) - Accessible weekly analysis of every team's strengths, weaknesses, personnel, and schematic direction.
 - [Check the Mic](https://podcasts.apple.com/us/podcast/check-the-mic-with-steve-palazzolo-sam-monson/id1761398472) - The 33rd Team's high-volume previews and reviews of every NFL game, player performance, analytics, and team-building discussion from Steve Palazzolo and Sam Monson.
 - [The Bill Barnwell Show](https://www.espn.com/espnradio/podcast/archive?id=15230808) - Transactions, contracts, coaching decisions, team-building logic, and analytical skepticism.
