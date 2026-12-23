@@ -145,6 +145,7 @@ Low-temperature shows where arguments are usually grounded in film, personnel, d
 - [nflverse Play-by-Play Dictionary](https://nflreadr.nflverse.com/articles/dictionary_pbp.html) - Field definitions for nflverse play-by-play data; consult this before interpreting model columns.
 - [FTN DVOA](https://ftnfantasy.com/stats/nfl/team-total-dvoa) - Opponent- and situation-adjusted team efficiency rankings and articles; downloads and additional views may require a subscription, and the wider FTN site carries sportsbook-partner promotions.
 - [Pro Football Reference Glossary](https://www.pro-football-reference.com/about/glossary.htm) - Definitions for conventional and advanced fields used throughout the site.
+- [Wind and NFL Player Production (Open Source Football)](https://opensourcefootball.com/posts/2026-12-02-nfl-wind-and-player-production/) - Reproducible study of how recorded game-time wind and temperature moved quarterback, receiver, and kicker production against each player's own season norm in 2014-2025 nflverse regular-season data, with full Python code, game-clustered intervals, and a list of results that did not hold up; free to read, uses recorded weather rather than forecasts, and has no precipitation, gust, or injury adjustments.
 
 ## Legacy / Archived
 
