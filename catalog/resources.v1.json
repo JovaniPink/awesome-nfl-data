@@ -1793,6 +1793,53 @@
     {
       "corrections": [],
       "dates": {
+        "createdAt": "2026-12-15"
+      },
+      "editorialStatus": "published",
+      "evidenceStatus": "unreviewed",
+      "id": "awesome-nfl-data:source:r-289ac1c589fb8ba8",
+      "kind": "source",
+      "legacyIds": [],
+      "limitations": [
+        "Catalog inclusion is curation, not endorsement, permission, maintenance proof, or model fitness proof.",
+        "This record does not establish a dataset vintage, retrieval snapshot, license grant, or current availability."
+      ],
+      "projectId": "awesome-nfl-data",
+      "provenance": {
+        "methodIds": [],
+        "sourceIds": []
+      },
+      "relationships": [],
+      "schemaVersion": "1.1",
+      "semantics": {
+        "domains": [
+          "sports"
+        ],
+        "entities": [],
+        "tags": [
+          "catalog-resource"
+        ],
+        "topics": [
+          "historical-research"
+        ]
+      },
+      "source": {
+        "accessStatus": "unknown",
+        "authorityRole": "unknown",
+        "canonicalUrl": "https://betintell.com/are-betting-odds-accurate/",
+        "license": "Resource-specific terms apply; catalog inclusion grants no license.",
+        "methodologyWarnings": [
+          "Review the publisher methodology, access conditions, license, retrieval date, review date, and as-of meaning before use."
+        ],
+        "publisher": "BET Intelligence: How accurate are betting odds?"
+      },
+      "summary": "Calibration study of NFL closing moneylines for 5,281 games (2006-2025 seasons, from nflverse): how often favorites won versus what the de-vigged odds implied, by price band with 95% intervals; free CC BY 4.0 CSV of aggregated bands (no game-level rows, moneyline only). Market data analysis, not picks.",
+      "title": "BET Intelligence: How accurate are betting odds?",
+      "visibility": "public"
+    },
+    {
+      "corrections": [],
+      "dates": {
         "createdAt": "2026-08-30"
       },
       "editorialStatus": "published",
